@@ -72,7 +72,7 @@ me = {
   </tr>
   <tr>
     <td><b>2026</b></td>
-    <td>Earned CompTIA Security+ and continued developing my IT and cybersecurity portfolio.</td>
+    <td>Earned CompTIA A+ & CompTIA Security+ and continued developing my IT and cybersecurity portfolio.</td>
   </tr>
   <tr>
     <td><b>Now</b></td>
