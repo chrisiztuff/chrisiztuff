@@ -41,8 +41,7 @@ me = {
     "interests": [
         "Security Engineering",
         "AI Security",
-        "IT Infrastructure",
-        "Penetration Testing"
+        "IT Infrastructure"
     ],
     "approach": "Learning through hands-on labs and projects"
 }
