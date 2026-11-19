@@ -1,30 +1,30 @@
 
 <p align="center">
   <a href="https://github.com/chrisiztuff">
-    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Christopher%20Tran&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=IT%20Support%20%7C%20Cybersecurity%20%7C%20Security%2B%20Certified&descSize=19&descAlignY=64" width="100%" alt="Christopher Tran - IT Support and Cybersecurity" />
+    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:080D18,100:1455C0&height=220&section=header&text=Christopher%20Tran&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=IT%20Support%20%7C%20Cybersecurity%20%7C%20Security%2B%20Certified&descSize=19&descAlignY=64" width="100%" alt="Christopher Tran - IT Support and Cybersecurity" />
   </a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+learning+by+doing.;%3E+building+my+cybersecurity+skills.;%3E+exploring+security+engineering+and+AI." width="100%" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=38BDF8&background=080D18&center=true&vCenter=true&width=854&height=64&lines=%3E+learning+by+doing.;%3E+building+my+cybersecurity+skills.;%3E+exploring+security+engineering+and+AI." width="100%" alt="Animated introduction" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/christopher-tran-391b7b19a/">
-    <img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1455C0?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="https://github.com/chrisiztuff/IT-Support-Portfolio">
-    <img src="https://img.shields.io/badge/IT_Portfolio-A21517?style=for-the-badge" alt="IT Portfolio" />
+    <img src="https://img.shields.io/badge/IT_Portfolio-1455C0?style=for-the-badge" alt="IT Portfolio" />
   </a>
   <a href="https://github.com/chrisiztuff/Cybersecurity-Portfolio">
-    <img src="https://img.shields.io/badge/Cybersecurity_Portfolio-A21517?style=for-the-badge" alt="Cybersecurity Portfolio" />
+    <img src="https://img.shields.io/badge/Cybersecurity_Portfolio-1455C0?style=for-the-badge" alt="Cybersecurity Portfolio" />
   </a>
   <a href="mailto:christran2019@gmail.com">
-    <img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1455C0?style=for-the-badge" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-A%2B-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="CompTIA A+" />
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="CompTIA Security+" />
-  <img src="https://img.shields.io/badge/CySA%2B-In_Progress-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="CySA+ In Progress" />
+  <img src="https://img.shields.io/badge/CompTIA-A%2B-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CompTIA A+" />
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CompTIA Security+" />
+  <img src="https://img.shields.io/badge/CySA%2B-In_Progress-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CySA+ In Progress" />
 </p>
 
 ## 🧬 about
@@ -72,7 +72,7 @@ me = {
   </tr>
   <tr>
     <td><b>2026</b></td>
-    <td>Earned CompTIA A+ & CompTIA Security+ and continued developing my IT and cybersecurity portfolio.</td>
+    <td>Earned CompTIA Security+ and continued developing my IT and cybersecurity portfolio.</td>
   </tr>
   <tr>
     <td><b>Now</b></td>
@@ -123,7 +123,7 @@ me = {
         <code>DNS</code>
       </p>
       <a href="https://github.com/chrisiztuff/IT-Support-Portfolio/tree/main/CompTIA-CertMaster-Labs">
-        <img src="https://img.shields.io/badge/View_Project-A21517?style=for-the-badge" alt="View Active Directory Project" />
+        <img src="https://img.shields.io/badge/View_Project-1455C0?style=for-the-badge" alt="View Active Directory Project" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -138,7 +138,7 @@ me = {
         <code>Documentation</code>
       </p>
       <a href="https://github.com/chrisiztuff/IT-Support-Portfolio/tree/main/CompTIA-CertMaster-Labs">
-        <img src="https://img.shields.io/badge/View_Labs-A21517?style=for-the-badge" alt="View Support Ticket Labs" />
+        <img src="https://img.shields.io/badge/View_Labs-1455C0?style=for-the-badge" alt="View Support Ticket Labs" />
       </a>
     </td>
   </tr>
@@ -156,7 +156,7 @@ me = {
         <code>DVWA</code>
       </p>
       <a href="https://github.com/chrisiztuff/Cybersecurity-Portfolio">
-        <img src="https://img.shields.io/badge/View_Project-A21517?style=for-the-badge" alt="View VAPT Project" />
+        <img src="https://img.shields.io/badge/View_Project-1455C0?style=for-the-badge" alt="View VAPT Project" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -171,7 +171,7 @@ me = {
         <code>Cybersecurity</code>
       </p>
       <a href="https://github.com/chrisiztuff/IT-Support-Portfolio">
-        <img src="https://img.shields.io/badge/Explore_Projects-A21517?style=for-the-badge" alt="Explore Projects" />
+        <img src="https://img.shields.io/badge/Explore_Projects-1455C0?style=for-the-badge" alt="Explore Projects" />
       </a>
     </td>
   </tr>
