@@ -1,9 +1,10 @@
 
+
 <p align="center">
   <a href="https://github.com/chrisiztuff">
     <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:080D18,100:1455C0&height=220&section=header&text=Christopher%20Tran&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=IT%20Support%20%7C%20Cybersecurity%20%7C%20Security%2B%20Certified&descSize=19&descAlignY=64" width="100%" alt="Christopher Tran - IT Support and Cybersecurity" />
   </a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=38BDF8&background=080D18&center=true&vCenter=true&width=854&height=64&lines=%3E+learning+by+doing.;%3E+building+my+cybersecurity+skills.;%3E+exploring+security+engineering+and+AI." width="100%" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=080D18&center=true&vCenter=true&width=854&height=64&lines=%3E+learning+by+doing.;%3E+building+my+cybersecurity+skills.;%3E+exploring+security+engineering+and+AI." width="100%" alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -22,9 +23,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-A%2B-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CompTIA A+" />
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CompTIA Security+" />
-  <img src="https://img.shields.io/badge/CySA%2B-In_Progress-BFDBFE?style=for-the-badge&labelColor=080D18" alt="CySA+ In Progress" />
+  <img src="https://img.shields.io/badge/CompTIA-A%2B-22C55E?style=for-the-badge&labelColor=080D18" alt="CompTIA A+" />
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-22C55E?style=for-the-badge&labelColor=080D18" alt="CompTIA Security+" />
+  <img src="https://img.shields.io/badge/CySA%2B-In_Progress-E5EE4E?style=for-the-badge&labelColor=080D18" alt="CySA+ In Progress" />
 </p>
 
 ## 🧬 about
@@ -175,5 +176,6 @@ me = {
     </td>
   </tr>
 </table>
+
 
 
