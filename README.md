@@ -1,5 +1,4 @@
 
-
 <p align="center">
   <a href="https://github.com/chrisiztuff">
     <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:080D18,100:1455C0&height=220&section=header&text=Christopher%20Tran&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=IT%20Support%20%7C%20Cybersecurity%20%7C%20Security%2B%20Certified&descSize=19&descAlignY=64" width="100%" alt="Christopher Tran - IT Support and Cybersecurity" />
@@ -10,6 +9,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/christopher-tran-391b7b19a/">
     <img src="https://img.shields.io/badge/LinkedIn-1455C0?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://docs.google.com/document/d/1_g1_JRFybbV8l4cF9hADyYX0wLKXvUmgKrLItkPOHnA/edit?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-1455C0?style=for-the-badge" alt="Resume" />
   </a>
   <a href="https://github.com/chrisiztuff/IT-Support-Portfolio">
     <img src="https://img.shields.io/badge/IT_Portfolio-1455C0?style=for-the-badge" alt="IT Portfolio" />
