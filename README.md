@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/christopher-tran-391b7b19a/">
     <img src="https://img.shields.io/badge/LinkedIn-1455C0?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="https://docs.google.com/document/d/1_g1_JRFybbV8l4cF9hADyYX0wLKXvUmgKrLItkPOHnA/edit?usp=sharing">
+  <a href="https://docs.google.com/document/d/1_g1_JRFybbV8l4cF9hADyYX0wLKXvUmgKrLItkPOHnA/edit?usp=sharing](https://docs.google.com/document/d/1PButAd67sJtbbMnt_-Jwae4lBw30Oz07ohhljvQleJQ/edit?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-1455C0?style=for-the-badge" alt="Resume" />
   </a>
   <a href="https://github.com/chrisiztuff/IT-Support-Portfolio">
